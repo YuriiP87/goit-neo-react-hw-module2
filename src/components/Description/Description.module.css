@@ -1,0 +1,16 @@
+.description {
+  margin-bottom: 24px;
+}
+
+.title {
+  margin-bottom: 12px;
+  color: #38281f;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.text {
+  color: #66594d;
+  font-size: 16px;
+  line-height: 1.6;
+}

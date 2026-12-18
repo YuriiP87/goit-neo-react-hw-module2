@@ -1,0 +1,11 @@
+.statistics {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 24px;
+  padding: 0;
+  list-style: none;
+  color: #38281f;
+  font-size: 16px;
+  line-height: 1.5;
+}
